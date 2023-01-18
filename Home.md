@@ -129,6 +129,20 @@ In order to obtain accurate estimates of unknown angles θx and θy, the F-IBM Q
 
 For the two-copy measurements in Fig. 3 with vx ≠ vy, a slightly different error mitigation process was used. At the time these particular data were being taken, it was not possible to recalibrate in between estimating the unknown angle. Hence, the calibration step was only performed once, immediately before estimating the unknown angle. To increase the utility of the error mitigation in this case, 30 known angles in the range θ ∈ [−0.05, 0.05] rad were used instead.
 
+## Clifford data regression error mitigation 
+is a technique used to reduce the effects of errors in data regression models. It is based on the Clifford algebra, which is a generalization of vectors, vectors and matrices. It works by introducing a set of additional variables into the regression model, which are then adjusted to account for errors in the data. This adjustment helps the model to better predict the relationship between the dependent and independent variables. It is particularly useful for data sets with a lot of noise and outliers.
+
+Let X be the set of independent variables and Y be the dependent variable. Let A be a matrix of the coefficients used to fit the data.
+
+Clifford data regression error mitigation involves the following steps:
+
+1. Introduce additional variables V to the model: Y = A*V
+2. Calculate the residuals of the model: r = Y - A*V
+3. Calculate a metric of the residuals, such as the sum of squares: SSE = ∑rᵢ²
+4. Use an optimization algorithm to adjust the coefficients A and the additional variables V to minimize the SSE.
+
+This technique can help to reduce the effects of errors in data regression models by introducing additional variables and adjusting them to account for the errors.
+
 
 
 
