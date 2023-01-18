@@ -160,3 +160,4 @@ This technique can help to reduce the effects of errors in data regression model
 
 ## Ref
 - [1] https://theconversation.com/physicists-have-used-entanglement-to-stretch-the-uncertainty-principle-improving-quantum-measurements-197712
+- https://github.com/SteveJustin1963/tec-BOOKS/blob/master/QC/intro%20Quantum%20Computing%20Kaye%20Laflamme%20Mosca%202007.pdf
